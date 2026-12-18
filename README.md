@@ -1,46 +1,36 @@
-# Python Data Science Portfolio
+# A/B Testing for E-Commerce
 
-Collection of Python projects covering data analysis, machine learning, and statistical testing.
-
----
-
-## Projects
-
-### Customer Churn Prediction
-- Data preprocessing
-- Exploratory Data Analysis (EDA)
-- Machine Learning Classification
-
-### Hotel Reservation Cancellation
-- Booking pattern analysis
-- Cancellation prediction
-
-### A/B Testing Analysis
-- Statistical hypothesis testing
-- Business insights and recommendations
-
-### Population Growth Trends
-- Data visualization
-- Trend analysis
-
-### Mobile Price Prediction
-- Feature engineering
-- Predictive modeling
+A Python-based statistical analysis project to evaluate e-commerce experiments and support data-driven business decisions.
 
 ---
+
+## Project Overview
+
+This project focuses on analyzing A/B testing results in an e-commerce environment to compare experimental groups and evaluate whether observed differences are statistically significant.
+
+## Objectives
+
+- Analyze and compare experimental groups.
+- Conduct statistical hypothesis testing.
+- Evaluate experimental results.
+- Generate business insights and recommendations.
+- Perform Exploratory Data Analysis (EDA).
 
 ## Tools & Libraries
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-Learn
-- Jupyter Notebook
+- **Jupyter Notebook**
+- **Matplotlib**
+- **NumPy**
+- **Pandas**
+- **Python**
+- **SciPy**
+- **Seaborn**
 
----
+## Key Skills
 
-## Author
-
-**GitHub:** [byn09](https://github.com/byn09)
+- **A/B Testing**
+- **Business Insight Generation**
+- **Data Cleaning & Preprocessing**
+- **Data Visualization**
+- **Exploratory Data Analysis (EDA)**
+- **Statistical Hypothesis Testing**
